@@ -1,1 +1,1 @@
-# AI-Productivity-assistant2
+# AI-Productivity-assistant
